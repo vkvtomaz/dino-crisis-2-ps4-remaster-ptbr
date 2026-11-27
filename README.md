@@ -1,9 +1,6 @@
-# 🦖 Dino Crisis 2 — PS4 Remaster Edition (Dublado & Legendado PT-BR)
+# 🦖 Dino Crisis 2 — PS4 Remaster Edition (Dublado & Legendado PT-BR) 🦖
 
-![Platform](https://img.shields.io/badge/Plataforma-PS4%20(GoldHEN)-003791?style=for-the-badge&logo=playstation)
-![Resolution](https://img.shields.io/badge/Render%203D-8x%20(2560x1920)%20%2B%20CMAA-success?style=for-the-badge)
-![Language](https://img.shields.io/badge/Idioma-100%25%20Dublado%20%26%20Legendado%20PT--BR-yellow?style=for-the-badge)
-![Release](https://img.shields.io/badge/Versão-v1.0%20Stable-informational?style=for-the-badge)
+`🎮 Plataforma: PS4 (GoldHEN)` · `🖥️ Render 3D: 8x (2560x1920) + CMAA` · `🇧🇷 Idioma: 100% Dublado & Legendado PT-BR` · `📦 Versão: v1.0 Stable`
 
 Pipeline de engenharia, patches MIPS/Lua, presets gráficos calibrados e automação de reempacotamento para transformar o lançamento clássico de **Dino Crisis 2** no PlayStation 4 (`CUSA59651` / motor oficial **PS1HD / Syrup**) em uma edição definitiva em **alta definição (8×)** totalmente **Dublada e Legendada em Português do Brasil**.
 
@@ -11,7 +8,7 @@ Pipeline de engenharia, patches MIPS/Lua, presets gráficos calibrados e automa�
 
 ---
 
-## ✨ Melhorias Técnicas Implementadas (v1.0)
+## Melhorias Técnicas Implementadas (v1.0)
 
 Diferente da versão original da PS Store — que opera em baixa escala interna, apresenta forte granulação de *dithering* de 15 bits e derruba o jogo para o disco europeu **50 Hz PAL** (17% mais lento) quando o console está em Português — esta versão aplica seis intervenções diretas no pacote:
 
@@ -24,7 +21,7 @@ Diferente da versão original da PS Store — que opera em baixa escala interna,
 | **Áudio, Vídeo CGI & CD-ROM XA** | Apenas inglês sem legendas nas CGIs | Preservação bit-a-bit de setores **Mode 2 Form 2 (`XA`/`STR`)**, validação **EDC/ECC Reed-Solomon** em Form 1 e recálculo binário de **LBA/MSF no `.TOC`** |
 | **Empacotamento & Dashboard** | Jogo base + Patch separado ou dependência de FTP/AFR | **FPKG Único Autônomo** (`v1.01` + Backport integrados) com ícone `512×512` e painel `1920×1080` customizados |
 
-### 🎨 Perfis Visuais Calibrados no Menu *Options*
+### Perfis Visuais Calibrados no Menu *Options*
 * **Remaster 8x Ultra (`Modern.json`):** Renderização 8× pura (`fx_smoothing = false`) com contraste e gama ajustados — máxima nitidez nos modelos 3D da Regina, Dylan, armas e dinossauros.
 * **Cenários Suaves 8x (`Default.json`):** Mantém o 3D em 8× e ativa suavização dedicada (`0.85`) para atenuar os pixels dos cenários 2D pré-renderizados (`320×240`) e macroblocos das CGIs.
 * **Cel-Shading 8x HQ (`RetroModern.json`):** Contornos marcados e posterização limpa em alta resolução.
@@ -46,7 +43,7 @@ Este projeto de engenharia no PS4 só ganha vida em nosso idioma graças ao trab
 
 ---
 
-## 🚀 Como Construir o Seu `.pkg` (Passo a Passo)
+## Como Construir o Seu `.pkg` (Passo a Passo)
 
 > ⚠️ **Aviso Legal:** Este repositório **NÃO contém** jogos comerciais, arquivos `.pkg`, imagens `.bin`/`.iso`, executáveis da Sony (`eboot.bin`) nem ferramentas proprietárias de SDK. Você deve utilizar o dump legítimo do seu próprio jogo no PS4 e baixar o patch/ISO de localização diretamente nas páginas oficiais dos criadores.
 
