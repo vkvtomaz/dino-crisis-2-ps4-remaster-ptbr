@@ -1,0 +1,15 @@
+--bios-hide-sce-osd=1
+--use-lopnor-spu=1
+--mcd0=%TITLE_ID%_vmc_slot_0.mcd
+--mcd1=%TITLE_ID%_vmc_slot_1.mcd
+--cdrom-cmd-time=200
+--mdec-dma-period0=15
+--mdec-dma-period1=15
+--region-dir=SIEA
+--ps4-trophies=0
+--ps5-uds=1
+--globalgamedata-dir=global
+--uprender-scale=8
+--postproc-aa=cmaa
+--gpu-24-bit-color=1
+--enable-user-color-adjustment=1

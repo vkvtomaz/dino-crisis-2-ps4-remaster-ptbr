@@ -1,0 +1,40 @@
+# Instaladores, imagens de disco e dumps proprietários (NUNCA subir)
+*.pkg
+*.bin
+*.iso
+*.img
+*.cue
+*.toc
+*.ccd
+*.sub
+*.ppf
+*.xdelta
+*.bps
+
+# Executáveis e metadados encriptados/fSELF de PS4 e SDK
+eboot.bin
+*.prx
+*.sprx
+*.self
+*.fself
+*.sfo
+*.trp
+keystone
+npbind.dat
+nptitle.dat
+pronunciation.*
+orbis-pub-*
+gengp4*
+*.gp4
+
+# Pastas de trabalho, cache e mods brutos locais
+work/
+pkg_tmp/
+mods_externos/
+raw_fullgame/
+raw_backport/
+release_v1_backup/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
